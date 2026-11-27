@@ -6,8 +6,18 @@
     <description>Your home on the internet.</description>
     <dc:creator>Michael B</dc:creator>
     <language>en-IE</language>
-    <lastBuildDate>Sun, 15 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://mbehan-tester1.github.io/test7/feeds/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <link>https://mbehan-tester1.github.io/test7/index.html?post=29ad70c3-2e7c-46dc-9ffd-88bd9c72cb97</link>
+      <guid isPermaLink="true">https://mbehan-tester1.github.io/test7/index.html?post=29ad70c3-2e7c-46dc-9ffd-88bd9c72cb97</guid>
+      <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Michael B</dc:creator>
+      <description>Testing performance updates</description>
+      <content:encoded><![CDATA[<article>
+  <p>Testing performance updates</p>
+</article>]]></content:encoded>
+    </item>
     <item>
       <link>https://mbehan-tester1.github.io/test7/index.html?post=a60521f7-8d1f-464a-bf01-b5f91a067868</link>
       <guid isPermaLink="true">https://mbehan-tester1.github.io/test7/index.html?post=a60521f7-8d1f-464a-bf01-b5f91a067868</guid>
