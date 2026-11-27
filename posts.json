@@ -1,15 +1,16 @@
 [
   {
-    "emoji" : "📝",
-    "parentId" : "1b44f7e6-3868-4bfb-8d42-9f7d2500066e",
-    "date" : "2026-11-27",
     "content" : [
       {
-        "type" : "paragraph",
-        "text" : "Related test"
+        "text" : "Related test",
+        "type" : "paragraph"
       }
     ],
-    "id" : "c949d0e2-221b-41e4-bfa1-20260babbadf"
+    "date" : "2026-11-27",
+    "id" : "c949d0e2-221b-41e4-bfa1-20260babbadf",
+    "parentId" : "1b44f7e6-3868-4bfb-8d42-9f7d2500066e",
+    "emoji" : "📝",
+    "pinned" : true
   },
   {
     "content" : [
@@ -18,13 +19,12 @@
         "text" : "Testing performance updates"
       }
     ],
-    "date" : "2026-11-27",
     "id" : "29ad70c3-2e7c-46dc-9ffd-88bd9c72cb97",
+    "date" : "2026-11-27",
     "emoji" : "📝"
   },
   {
     "emoji" : "📝",
-    "id" : "a60521f7-8d1f-464a-bf01-b5f91a067868",
     "date" : "2026-11-15",
     "content" : [
       {
@@ -37,7 +37,8 @@
         "language" : "swift",
         "type" : "code"
       }
-    ]
+    ],
+    "id" : "a60521f7-8d1f-464a-bf01-b5f91a067868"
   },
   {
     "content" : [
@@ -54,19 +55,17 @@
     "date" : "2026-11-15"
   },
   {
-    "id" : "e832adad-c7ee-477c-bacd-b270587243e6",
-    "emoji" : "📝",
     "date" : "2026-11-15",
+    "id" : "e832adad-c7ee-477c-bacd-b270587243e6",
     "content" : [
       {
         "type" : "quote",
         "text" : "Only a quote"
       }
-    ]
+    ],
+    "emoji" : "📝"
   },
   {
-    "emoji" : "📸",
-    "id" : "e9f11a1c-d2bc-4cc4-8c7c-136998f1e358",
     "content" : [
       {
         "poster" : "assets/posts/e9f11a1c-d2bc-4cc4-8c7c-136998f1e358-video-1-poster.jpg",
@@ -76,11 +75,12 @@
         "src" : "assets/posts/e9f11a1c-d2bc-4cc4-8c7c-136998f1e358-video-1.mov"
       }
     ],
-    "date" : "2026-11-15"
+    "id" : "e9f11a1c-d2bc-4cc4-8c7c-136998f1e358",
+    "date" : "2026-11-15",
+    "emoji" : "📸"
   },
   {
-    "pinned" : true,
-    "id" : "191b851d-4417-4c87-9886-2e1a4eb8e576",
+    "date" : "2026-11-15",
     "content" : [
       {
         "caption" : "Dark photo test",
@@ -89,10 +89,13 @@
         "alt" : "Scary dude"
       }
     ],
-    "emoji" : "📸",
-    "date" : "2026-11-15"
+    "pinned" : true,
+    "id" : "191b851d-4417-4c87-9886-2e1a4eb8e576",
+    "emoji" : "📸"
   },
   {
+    "emoji" : "📸",
+    "date" : "2026-11-15",
     "content" : [
       {
         "type" : "image",
@@ -100,9 +103,7 @@
         "alt" : "Photo test"
       }
     ],
-    "emoji" : "📸",
-    "id" : "e8b304d7-ff86-4ceb-8038-06b13d753346",
-    "date" : "2026-11-15"
+    "id" : "e8b304d7-ff86-4ceb-8038-06b13d753346"
   },
   {
     "content" : [
@@ -112,20 +113,20 @@
         "alt" : "Screenshot test"
       }
     ],
+    "id" : "5b867191-54ca-4f05-a30e-7aa0d26adc2f",
     "date" : "2026-11-15",
-    "emoji" : "📸",
-    "id" : "5b867191-54ca-4f05-a30e-7aa0d26adc2f"
+    "emoji" : "📸"
   },
   {
-    "date" : "2026-11-11",
     "emoji" : "📝",
-    "pinned" : true,
+    "id" : "1b44f7e6-3868-4bfb-8d42-9f7d2500066e",
     "content" : [
       {
         "type" : "paragraph",
         "text" : "Testing testing"
       }
     ],
-    "id" : "1b44f7e6-3868-4bfb-8d42-9f7d2500066e"
+    "date" : "2026-11-11",
+    "pinned" : true
   }
 ]
